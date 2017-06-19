@@ -1,31 +1,55 @@
-On this page we provide additional material related to our ISWC2017 submission "'''Induction of Property-Specific Dependency Graph Patterns for Relation Detection via Frequent Subgraph Mining'''", such as the patterns that we found, the gold standard, evaluation material, and evaluation results.
+On this page we provide additional material related to our ISWC2017 submission "'''Induction of Property-Specific Dependency Graph Patterns for Relation Detection via Frequent Subgraph Mining'''", such as the patterns that we found, training data, the gold standard, evaluation material, and evaluation results.
 
 Abstract of our paper: ''Relation detection is the task of detecting whether within a text a certain relation, e.g., that someone is the author of something, is expressed. This task is challenging because, due to the variability of natural language, there can be hundreds of ways in which a relation can be expressed. In this paper we present an approach that mines frequent relation-specific graph patterns from dependency parses of example sentences collected via distant supervision. Frequent Subgraph Mining is applied to derive relation-specific dependency graph patterns that can be applied for relation detection. We applied our approach using the Japanese Wikipedia as a text source and DBpedia as a data source. An automatic evaluation as well as an evaluation incorporating human judgement shows that the patterns can be applied to detect relations in Japanese texts with high precision.''
 
 * Induced Patterns
 ** induction protocol
 *** excerpt from file fusilli-author-train-10-80-0.01-0.2-5-100-0.7
- 30	313	1	false	0	0
- 30	313	0.9	false	0	0
- 30	313	0.8	false	0	1
- 30	313	0.7	false	1	464
- 30	313	0.6	false	1	375
- 30	313	0.5	true	0	30
- 200	313	0.7	false	1	419
- 200	313	0.6	false	1	396
- 200	313	0.5	true	0	12000
- 200	313	0.7	false	1	429
- 200	313	0.6	false	1	388
- 200	313	0.5	true	0	12000
-Meaning: This is an excerpt from the protocol related to the property ''dbo:author'' (see filename of the protocol). For example, the first line expressed that given a timeout value of 30 minutes (first column), given the cluster with ID 313 (second column), given the tau value 1 (third column), no timeout occurred ("false" in fourth column) and no patterns were induced ("0" in fifth column). Given a higher timeout value of 200 minutes, frequent subgraph mining is not applied on that cluster with tau=1 anymore, since no timeout occured for that cluster with that tau value for smaller timeout values.
+ 30	313	1	false	0
+ 30	313	0.9	false	0
+ 30	313	0.8	false	0
+ 30	313	0.7	false	1
+ 30	313	0.6	false	1
+ 30	313	0.5	true	0
+ 200	313	0.7	false	1
+ 200	313	0.6	false	1
+ 200	313	0.5	true	0
+ 200	313	0.7	false	1
+ 200	313	0.6	false	1
+ 200	313	0.5	true	0
+Meaning: This is an excerpt from the protocol related to the property ''dbo:author'' (see filename of the protocol). For example, the first line expressed that given a timeout value of 30 minutes (first column), given the cluster with ID 313 (second column), given the tau value 1 (third column), no timeout occurred ("false" in fourth column) and no patterns were induced ("0" in fifth column). Given a higher timeout value of 200 minutes, frequent subgraph mining is not applied on that cluster with tau=1 anymore, since no timeout occurred for that cluster with that tau value for smaller timeout values.
 
- given a timeout value in minutes (first column) of 30 or 200 minutes, for the cluster with the ID 313 (second column), for a specific tau value (third column, e.g., 0.7) 
+Links to protocol files for each property: [[fusilli-author-train-10-80-0.01-0.2-5-100-0.7.txt|author]], [[fusilli-bandMember-train-10-80-0.01-0.2-5-100-0.7.txt|bandMember]], [[fusilli-crosses-train-10-80-0.01-0.2-5-100-0.7.txt|crosses]], [[fusilli-foundingYear-train-10-80-0.01-0.2-5-100-0.7.txt|foundingYear]], [[fusilli-languageFamily-train-10-80-0.01-0.2-5-100-0.7.txt|languageFamily]], [[fusilli-locationCity-train-10-80-0.01-0.2-5-100-0.7.txt|locationCity]], [[fusilli-nationality-train-10-80-0.01-0.2-5-100-0.7.txt|nationality]], [[fusilli-occupation-train-10-80-0.01-0.2-5-100-0.7.txt|occupation]], [[fusilli-parent-train-10-80-0.01-0.2-5-100-0.7.txt|parent]], [[fusilli-yearOfConstruction-train-10-80-0.01-0.2-5-100-0.7.txt|yearOfConstruction]].
+
+** training data
+(set of sentences for each property)
+
+** pattern statistics
+ cnt_available_clusters: 1427
+ cnt_clusters_processed: 1234
+ rel_clusters_processed: 86.47 %
+ cnt_clusters_where_we_found_patterns: 192
+ cnt_clusters_where_we_found_no_patterns: 1042
+ total_pattern_cnt: 522
+For each property, for how many clusters did we find patterns:
+ dbo:foundingYear -> 35 / 157 (22.29)
+ dbo:bandMember -> 22 / 62 (35.48)
+ dbo:crosses -> 1 / 9 (11.11)
+ dbo:locationCity -> 12 / 75 (16)
+ dbo:nationality -> 8 / 134 (5.97)
+ dbo:parent -> 31 / 316 (9.81)
+ dbo:yearOfConstruction -> 1 / 10 (10)
+ dbo:author -> 22 / 174 (12.64)
+ dbo:languageFamily -> 9 / 55 (16.36)
+ dbo:occupation -> 51 / 242 (21.07)
 ** pattern files
 ** visualized patterns
 
 * Gold Standard
 ** Guidelines to evaluators
+*** [[EvaluationGuidelines.pdf|EvaluationGuidelines.pdf]], [[EnglishSentences.pdf|EnglishSentences.pdf]]
 ** Sample evaluation sheet
+*** [[Empty-Sheet-1-a.pdf|Empty-Sheet-1-a.pdf]]
 ** Data annotated by evaluators
 
 * Evaluation Results
