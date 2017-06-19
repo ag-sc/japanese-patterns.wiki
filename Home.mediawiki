@@ -5,6 +5,20 @@ _Relation detection is the task of detecting whether within a text a certain rel
 
 # Induced Patterns
 * induction protocol
+** excerpt from file fusilli-author-train-10-80-0.01-0.2-5-100-0.7
+30	313	1	false	0	0
+30	313	0.9	false	0	0
+30	313	0.8	false	0	1
+30	313	0.7	false	1	464
+30	313	0.6	false	1	375
+30	313	0.5	true	0	30
+200	313	0.7	false	1	419
+200	313	0.6	false	1	396
+200	313	0.5	true	0	12000
+200	313	0.7	false	1	429
+200	313	0.6	false	1	388
+200	313	0.5	true	0	12000
+
 * pattern files
 * visualized patterns
 
