@@ -1,31 +1,30 @@
-On this page we provide additional material related to our ISWC2017 submission "**Induction of Property-Specific Dependency Graph Patterns for Relation Detection via Frequent Subgraph Mining**", such as the patterns that we found, the gold standard, evaluation material, and evaluation results.
+On this page we provide additional material related to our ISWC2017 submission "'''Induction of Property-Specific Dependency Graph Patterns for Relation Detection via Frequent Subgraph Mining'''", such as the patterns that we found, the gold standard, evaluation material, and evaluation results.
 
-**Abstract of our paper:**
-_Relation detection is the task of detecting whether within a text a certain relation, e.g., that someone is the author of something, is expressed. This task is challenging because, due to the variability of natural language, there can be hundreds of ways in which a relation can be expressed. In this paper we present an approach that mines frequent relation-specific graph patterns from dependency parses of example sentences collected via distant supervision. Frequent Subgraph Mining is applied to derive relation-specific dependency graph patterns that can be applied for relation detection. We applied our approach using the Japanese Wikipedia as a text source and DBpedia as a data source. An automatic evaluation as well as an evaluation incorporating human judgement shows that the patterns can be applied to detect relations in Japanese texts with high precision._
+* Abstract of our paper: ''Relation detection is the task of detecting whether within a text a certain relation, e.g., that someone is the author of something, is expressed. This task is challenging because, due to the variability of natural language, there can be hundreds of ways in which a relation can be expressed. In this paper we present an approach that mines frequent relation-specific graph patterns from dependency parses of example sentences collected via distant supervision. Frequent Subgraph Mining is applied to derive relation-specific dependency graph patterns that can be applied for relation detection. We applied our approach using the Japanese Wikipedia as a text source and DBpedia as a data source. An automatic evaluation as well as an evaluation incorporating human judgement shows that the patterns can be applied to detect relations in Japanese texts with high precision.''
 
 # Induced Patterns
-* induction protocol
-** excerpt from file fusilli-author-train-10-80-0.01-0.2-5-100-0.7
-30	313	1	false	0	0
-30	313	0.9	false	0	0
-30	313	0.8	false	0	1
-30	313	0.7	false	1	464
-30	313	0.6	false	1	375
-30	313	0.5	true	0	30
-200	313	0.7	false	1	419
-200	313	0.6	false	1	396
-200	313	0.5	true	0	12000
-200	313	0.7	false	1	429
-200	313	0.6	false	1	388
-200	313	0.5	true	0	12000
+## induction protocol
+### excerpt from file fusilli-author-train-10-80-0.01-0.2-5-100-0.7
+ 30	313	1	false	0	0
+ 30	313	0.9	false	0	0
+ 30	313	0.8	false	0	1
+ 30	313	0.7	false	1	464
+ 30	313	0.6	false	1	375
+ 30	313	0.5	true	0	30
+ 200	313	0.7	false	1	419
+ 200	313	0.6	false	1	396
+ 200	313	0.5	true	0	12000
+ 200	313	0.7	false	1	429
+ 200	313	0.6	false	1	388
+ 200	313	0.5	true	0	12000
 
 * pattern files
 * visualized patterns
 
 # Gold Standard
-* Guidelines to evaluators
-* Sample evaluation sheet
-* Data annotated by evaluators
+## Guidelines to evaluators
+## Sample evaluation sheet
+## Data annotated by evaluators
 
 # Evaluation Results
-* ...
+## ...
