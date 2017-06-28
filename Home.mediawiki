@@ -275,14 +275,14 @@ yearOfConstruction: [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patter
 Warning: some images can be up to 30 MB in size.
 
 author: 
-[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-213-0.9-circo.pdf 1]
-[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-248-1-circo.pdf 2]
-[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-277-1-circo.pdf 3]
-[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-282-1-circo.pdf 4]
-[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-311-0.7-circo.pdf 5]
-[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-313-0.6-circo.pdf 6]
-[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-313-0.7-circo.pdf 7]
-[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-319-1-circo.pdf 8]
+[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-213-0.9-circo.pdf.jpg 1]
+[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-248-1-circo.pdf.jpg 2]
+[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-277-1-circo.pdf.jpg 3]
+[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-282-1-circo.pdf.jpg 4]
+[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-311-0.7-circo.pdf.jpg 5]
+[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-313-0.6-circo.pdf.jpg 6]
+[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-313-0.7-circo.pdf.jpg 7]
+[http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-319-1-circo.pdf.jpg 8]
 bandMember: [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-bandMember-train-3-10-80-0.01-0.2-5-0.7-200-100-16-0.6-circo.pdf.jpg 1]
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-bandMember-train-3-10-80-0.01-0.2-5-0.7-200-100-36-1-circo.pdf.jpg 2]
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-bandMember-train-3-10-80-0.01-0.2-5-0.7-200-100-52-0.7-circo.pdf.jpg 3]
