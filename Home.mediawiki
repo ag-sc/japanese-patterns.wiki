@@ -201,43 +201,47 @@ yearOfConstruction: [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patter
 * Data annotated by evaluators
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-1-a%20-%20Sheet1.tsv Sheet1-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-1-b%20-%20Sheet1.tsv Sheet1-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-1-c%20-%20Sheet1.tsv Sheet1-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-1-c%20-%20Sheet1.tsv Sheet1-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-2-a%20-%20Sheet1.tsv Sheet2-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-2-b%20-%20Sheet1.tsv Sheet2-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-2-c%20-%20Sheet1.tsv Sheet2-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-2-c%20-%20Sheet1.tsv Sheet2-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-3-a%20-%20Sheet1.tsv Sheet3-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-3-b%20-%20Sheet1.tsv Sheet3-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-3-c%20-%20Sheet1.tsv Sheet3-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-3-c%20-%20Sheet1.tsv Sheet3-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-4-a%20-%20Sheet1.tsv Sheet4-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-4-b%20-%20Sheet1.tsv Sheet4-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-4-c%20-%20Sheet1.tsv Sheet4-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-4-c%20-%20Sheet1.tsv Sheet4-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-5-a%20-%20Sheet1.tsv Sheet5-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-5-b%20-%20Sheet1.tsv Sheet5-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-5-c%20-%20Sheet1.tsv Sheet5-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-5-c%20-%20Sheet1.tsv Sheet5-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-6-a%20-%20Sheet1.tsv Sheet6-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-6-b%20-%20Sheet1.tsv Sheet6-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-6-c%20-%20Sheet1.tsv Sheet6-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-6-c%20-%20Sheet1.tsv Sheet6-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-7-a%20-%20Sheet1.tsv Sheet7-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-7-b%20-%20Sheet1.tsv Sheet7-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-7-c%20-%20Sheet1.tsv Sheet7-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-7-c%20-%20Sheet1.tsv Sheet7-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-8-a%20-%20Sheet1.tsv Sheet8-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-8-b%20-%20Sheet1.tsv Sheet8-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-8-c%20-%20Sheet1.tsv Sheet8-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-8-c%20-%20Sheet1.tsv Sheet8-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-9-a%20-%20Sheet1.tsv Sheet9-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-9-b%20-%20Sheet1.tsv Sheet9-b.tsv]
-[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-9-c%20-%20Sheet1.tsv Sheet9-c.tsv]
-
+[http://basil-ell.de/ISWC2017/files/eval_results/Sheet-9-c%20-%20Sheet1.tsv Sheet9-c.tsv]<br>
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-10-a%20-%20Sheet1.tsv Sheet10-a.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-10-b%20-%20Sheet1.tsv Sheet10-b.tsv]
 [http://basil-ell.de/ISWC2017/files/eval_results/Sheet-10-c%20-%20Sheet1.tsv Sheet10-c.tsv]
 
+* Files for the evaluation of inter-annotator agreement:
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_author.txt datafile_author.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_bandMember.txt datafile_bandMember.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_crosses.txt datafile_crosses.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_foundingYear.txt datafile_foundingYear.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_languageFamily.txt datafile_languageFamily.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_locationCity.txt datafile_locationCity.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_nationality.txt datafile_nationality.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_occupation.txt datafile_occupation.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_parent.txt datafile_parent.txt],
+[http://basil-ell.de/ISWC2017/files/eval_results/datafile_yearOfConstruction.txt datafile_yearOfConstruction.txt]
+
+* Compilation of all answers for all properties and all evaluators: [http://basil-ell.de/ISWC2017/files/eval_results/compiled.yml compiled.yml]
 = Evaluation Results =
 ** ...
