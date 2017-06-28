@@ -1,0 +1,354 @@
+---
+0:
+  cnt_available_negative_examples: 1182
+  cnt_checked_negative_examples: 828
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 828
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    12: 1
+    13: 1
+    14: 1
+    15: 1
+    16: 1
+    17: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    23: 1
+    24: 1
+    25: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 24
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "声優の"@ja .
+    _:b4 <http://myontology.org/conll#form> "声優"@ja .
+    _:b4 <http://myontology.org/conll#lemma> "声優"@ja .
+    _:b9 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b11 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "の"@ja .
+    _:b13 <http://myontology.org/conll#form> "の"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b13 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b2 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b13 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b4 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b20 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b22 <http://myontology.org/own#1-3_later> _:b23 .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b13 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b23 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b27 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b11 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b22 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#head> _:b33 .
+    _:b20 <http://myontology.org/own#multiword> _:b34 .
+1:
+  cnt_available_negative_examples: 1182
+  cnt_checked_negative_examples: 828
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 828
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    13: 1
+    14: 1
+    15: 1
+    16: 1
+    17: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    23: 1
+    24: 1
+    25: 1
+    3: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 24
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "声優の"@ja .
+    _:b4 <http://myontology.org/conll#form> "声優"@ja .
+    _:b4 <http://myontology.org/conll#lemma> "声優"@ja .
+    _:b9 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b11 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "の"@ja .
+    _:b13 <http://myontology.org/conll#form> "の"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b13 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b2 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b13 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b4 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b20 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b20 <http://myontology.org/own#1-3_later> _:b22 .
+    _:b9 <http://myontology.org/conll#postag> "固有名詞"@ja .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b13 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b22 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b27 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b11 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b20 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#head> _:b33 .
+2:
+  cnt_available_negative_examples: 1182
+  cnt_checked_negative_examples: 828
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 828
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    12: 1
+    13: 1
+    14: 1
+    15: 1
+    16: 1
+    17: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    23: 1
+    24: 1
+    25: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 24
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "声優の"@ja .
+    _:b4 <http://myontology.org/conll#form> "声優"@ja .
+    _:b4 <http://myontology.org/conll#lemma> "声優"@ja .
+    _:b9 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b11 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "の"@ja .
+    _:b13 <http://myontology.org/conll#form> "の"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b13 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b2 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b13 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b4 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b20 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b20 <http://myontology.org/own#1-3_later> _:b22 .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b13 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b22 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b26 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b11 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b20 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#head> _:b32 .
+    _:b33 <http://myontology.org/own#multiword> _:b34 .
+3:
+  cnt_available_negative_examples: 1182
+  cnt_checked_negative_examples: 828
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 828
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    14: 1
+    15: 1
+    16: 1
+    17: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    22: 1
+    23: 1
+    24: 1
+    25: 1
+    3: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 24
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "声優の"@ja .
+    _:b4 <http://myontology.org/conll#form> "声優"@ja .
+    _:b4 <http://myontology.org/conll#lemma> "声優"@ja .
+    _:b9 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b11 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "の"@ja .
+    _:b13 <http://myontology.org/conll#form> "の"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b13 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b2 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b13 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b4 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b20 <http://myontology.org/own#1-3_later> _:b21 .
+    _:b9 <http://myontology.org/conll#postag> "固有名詞"@ja .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b13 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b21 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b26 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b0 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b11 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b20 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#head> _:b33 .
+4:
+  cnt_available_negative_examples: 1182
+  cnt_checked_negative_examples: 828
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 828
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    13: 1
+    14: 1
+    15: 1
+    16: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    22: 1
+    23: 1
+    24: 1
+    25: 1
+    3: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 24
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "声優の"@ja .
+    _:b4 <http://myontology.org/conll#form> "声優"@ja .
+    _:b4 <http://myontology.org/conll#lemma> "声優"@ja .
+    _:b9 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b11 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "の"@ja .
+    _:b13 <http://myontology.org/conll#form> "の"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b13 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b2 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b13 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b4 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b20 <http://myontology.org/own#1-3_later> _:b21 .
+    _:b9 <http://myontology.org/conll#postag> "固有名詞"@ja .
+    _:b11 <http://myontology.org/conll#postag> "固有名詞"@ja .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b13 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b21 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b27 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b11 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b20 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b11 <http://myontology.org/conll#head> _:b33 .
+5:
+  cnt_available_negative_examples: 1182
+  cnt_checked_negative_examples: 828
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 828
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    13: 1
+    14: 1
+    15: 1
+    16: 1
+    17: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    23: 1
+    24: 1
+    25: 1
+    3: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 24
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "声優の"@ja .
+    _:b4 <http://myontology.org/conll#form> "声優"@ja .
+    _:b4 <http://myontology.org/conll#lemma> "声優"@ja .
+    _:b9 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b11 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b2 <http://myontology.org/conll#form> "の"@ja .
+    _:b13 <http://myontology.org/conll#form> "の"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b13 <http://myontology.org/conll#lemma> "の"@ja .
+    _:b2 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b13 <http://myontology.org/conll#postag> "連体化"@ja .
+    _:b4 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b20 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b22 <http://myontology.org/own#1-3_later> _:b23 .
+    _:b9 <http://myontology.org/conll#postag> "固有名詞"@ja .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b13 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b23 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b28 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b11 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b9 <http://myontology.org/conll#head> _:b33 .

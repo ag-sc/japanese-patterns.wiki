@@ -1,0 +1,205 @@
+---
+0:
+  cnt_available_negative_examples: 1115
+  cnt_checked_negative_examples: 781
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 781
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    12: 1
+    13: 1
+    14: 1
+    15: 1
+    16: 1
+    17: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    22: 1
+    23: 1
+    24: 1
+    25: 1
+    26: 1
+    27: 1
+    28: 1
+    29: 1
+    3: 1
+    30: 1
+    31: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 32
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b6 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b8 <http://myontology.org/conll#postag> "接尾"@ja .
+    _:b6 <http://myontology.org/conll#postag> "数"@ja .
+    _:b0 <http://myontology.org/conll#lemma> "に"@ja .
+    _:b12 <http://myontology.org/conll#lemma> "に"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "は"@ja .
+    _:b15 <http://myontology.org/conll#lemma> "は"@ja .
+    _:b0 <http://myontology.org/conll#form> "に"@ja .
+    _:b12 <http://myontology.org/conll#form> "に"@ja .
+    _:b2 <http://myontology.org/conll#form> "は"@ja .
+    _:b15 <http://myontology.org/conll#form> "は"@ja .
+    _:b0 <http://myontology.org/conll#postag> "格助詞"@ja .
+    _:b12 <http://myontology.org/conll#postag> "格助詞"@ja .
+    _:b2 <http://myontology.org/conll#postag> "係助詞"@ja .
+    _:b15 <http://myontology.org/conll#postag> "係助詞"@ja .
+    _:b0 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b12 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b15 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b6 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b8 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b32 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b34 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b8 <http://myontology.org/conll#head> _:b36 .
+1:
+  cnt_available_negative_examples: 1115
+  cnt_checked_negative_examples: 781
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 781
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    12: 1
+    13: 1
+    14: 1
+    15: 1
+    16: 1
+    17: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    22: 1
+    23: 1
+    24: 1
+    25: 1
+    26: 1
+    27: 1
+    28: 1
+    29: 1
+    3: 1
+    30: 1
+    31: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 32
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b6 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b8 <http://myontology.org/conll#postag> "接尾"@ja .
+    _:b6 <http://myontology.org/conll#postag> "数"@ja .
+    _:b0 <http://myontology.org/conll#lemma> "に"@ja .
+    _:b12 <http://myontology.org/conll#lemma> "に"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "は"@ja .
+    _:b15 <http://myontology.org/conll#lemma> "は"@ja .
+    _:b0 <http://myontology.org/conll#form> "に"@ja .
+    _:b12 <http://myontology.org/conll#form> "に"@ja .
+    _:b2 <http://myontology.org/conll#form> "は"@ja .
+    _:b15 <http://myontology.org/conll#form> "は"@ja .
+    _:b0 <http://myontology.org/conll#postag> "格助詞"@ja .
+    _:b12 <http://myontology.org/conll#postag> "格助詞"@ja .
+    _:b2 <http://myontology.org/conll#postag> "係助詞"@ja .
+    _:b15 <http://myontology.org/conll#postag> "係助詞"@ja .
+    _:b0 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b12 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b15 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b6 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b8 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b32 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b34 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b34 <http://myontology.org/conll#head> _:b36 .
+2:
+  cnt_available_negative_examples: 1115
+  cnt_checked_negative_examples: 781
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 781
+  coverage:
+    0: 1
+    1: 1
+    10: 1
+    11: 1
+    12: 1
+    13: 1
+    14: 1
+    15: 1
+    16: 1
+    17: 1
+    18: 1
+    19: 1
+    2: 1
+    20: 1
+    21: 1
+    22: 1
+    23: 1
+    24: 1
+    25: 1
+    26: 1
+    27: 1
+    28: 1
+    29: 1
+    3: 1
+    30: 1
+    31: 1
+    4: 1
+    5: 1
+    6: 1
+    7: 1
+    8: 1
+    9: 1
+  coverage_value: 32
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b2 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b4 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b6 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b8 <http://myontology.org/conll#postag> "接尾"@ja .
+    _:b6 <http://myontology.org/conll#postag> "数"@ja .
+    _:b0 <http://myontology.org/conll#lemma> "に"@ja .
+    _:b12 <http://myontology.org/conll#lemma> "に"@ja .
+    _:b2 <http://myontology.org/conll#lemma> "は"@ja .
+    _:b15 <http://myontology.org/conll#lemma> "は"@ja .
+    _:b0 <http://myontology.org/conll#form> "に"@ja .
+    _:b12 <http://myontology.org/conll#form> "に"@ja .
+    _:b2 <http://myontology.org/conll#form> "は"@ja .
+    _:b15 <http://myontology.org/conll#form> "は"@ja .
+    _:b0 <http://myontology.org/conll#postag> "格助詞"@ja .
+    _:b12 <http://myontology.org/conll#postag> "格助詞"@ja .
+    _:b2 <http://myontology.org/conll#postag> "係助詞"@ja .
+    _:b15 <http://myontology.org/conll#postag> "係助詞"@ja .
+    _:b0 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b2 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b12 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b15 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b4 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b6 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b8 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b32 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b34 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b36 <http://myontology.org/conll#head> _:b15 .

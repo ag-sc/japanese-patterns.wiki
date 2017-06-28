@@ -1,0 +1,43 @@
+---
+0:
+  cnt_available_negative_examples: 1414
+  cnt_checked_negative_examples: 990
+  cnt_match_negative_example: ~
+  cnt_not_match_negative_example: 990
+  coverage:
+    0: 1
+    1: 1
+    2: 1
+    4: 1
+    5: 1
+  coverage_value: 5
+  pattern: |
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#subjOfProp> .
+    _:b0 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#objOfProp> .
+    _:b3 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasObjOfProp> .
+    _:b5 <http://myontology.org/own#senseArg> <http://lemon-model.net/lemon#wasSubjOfProp> .
+    _:b7 <http://myontology.org/conll#postag> "固有名詞"@ja .
+    _:b9 <http://myontology.org/conll#postag> "_"@ja .
+    _:b11 <http://myontology.org/conll#postag> "_"@ja .
+    _:b13 <http://myontology.org/conll#postag> "係助詞"@ja .
+    _:b3 <http://myontology.org/conll#postag> "数"@ja .
+    _:b16 <http://myontology.org/conll#postag> "数"@ja .
+    _:b18 <http://myontology.org/conll#postag> "サ変接続"@ja .
+    _:b20 <http://myontology.org/conll#postag> "サ変接続"@ja .
+    _:b22 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b24 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b26 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b28 <http://myontology.org/conll#postag> "一般"@ja .
+    _:b13 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b31 <http://myontology.org/conll#cpostag> "助詞"@ja .
+    _:b3 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b5 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b7 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b16 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b18 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b20 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b22 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b24 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b26 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b28 <http://myontology.org/conll#cpostag> "名詞"@ja .
+    _:b11 <http://myontology.org/conll#head> _:b43 .
