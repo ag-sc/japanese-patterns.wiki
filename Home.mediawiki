@@ -50,7 +50,7 @@ For each property, for how many clusters did we find patterns:
 
 * Gold Standard
 ** Guidelines to evaluators
-*** [[EvaluationGuidelines.pdf|EvaluationGuidelines.pdf]], [[EnglishSentences.pdf|EnglishSentences.pdf]]
+*** [http://basil-ell.de/ISWC2017/files/eval_documentation/EvaluationGuidelines.pdf EvaluationGuidelines.pdf], [[http://basil-ell.de/ISWC2017/files/eval_documentation/EnglishSentences.pdf EnglishSentences.pdf]
 ** Sample evaluation sheet
 *** [[Empty-Sheet-1-a.pdf|Empty-Sheet-1-a.pdf]]
 ** Data annotated by evaluators
