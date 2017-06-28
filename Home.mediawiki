@@ -19,14 +19,10 @@ Abstract of our paper: ''Relation detection is the task of detecting whether wit
  200	313	0.5	true	0
 Meaning: This is an excerpt from the protocol related to the property ''dbo:author'' (see filename of the protocol). For example, the first line expressed that given a timeout value of 30 minutes (first column), given the cluster with ID 313 (second column), given the tau value 1 (third column), no timeout occurred ("false" in fourth column) and no patterns were induced ("0" in fifth column). Given a higher timeout value of 200 minutes, frequent subgraph mining is not applied on that cluster with tau=1 anymore, since no timeout occurred for that cluster with that tau value for smaller timeout values.
 
-((((
-[[/files/fusilli_results/fusilli-author-train-10-80-0.01-0.2-5-100-0.7.txt]]
-
-[link text](files/fusilli_results/fusilli-author-train-10-80-0.01-0.2-5-100-0.7.txt "ALT TEXT")
-))))
 
 
-Links to protocol files for each property: [[files/fusilli_results/fusilli-author-train-10-80-0.01-0.2-5-100-0.7.txt|author]], [[fusilli-bandMember-train-10-80-0.01-0.2-5-100-0.7.txt|bandMember]], [[fusilli-crosses-train-10-80-0.01-0.2-5-100-0.7.txt|crosses]], [[fusilli-foundingYear-train-10-80-0.01-0.2-5-100-0.7.txt|foundingYear]], [[fusilli-languageFamily-train-10-80-0.01-0.2-5-100-0.7.txt|languageFamily]], [[fusilli-locationCity-train-10-80-0.01-0.2-5-100-0.7.txt|locationCity]], [[fusilli-nationality-train-10-80-0.01-0.2-5-100-0.7.txt|nationality]], [[fusilli-occupation-train-10-80-0.01-0.2-5-100-0.7.txt|occupation]], [[fusilli-parent-train-10-80-0.01-0.2-5-100-0.7.txt|parent]], [[fusilli-yearOfConstruction-train-10-80-0.01-0.2-5-100-0.7.txt|yearOfConstruction]].
+
+Links to protocol files for each property: [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-author-train-10-80-0.01-0.2-5-100-0.7.txt author], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-bandMember-train-10-80-0.01-0.2-5-100-0.7.txt bandMember], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-crosses-train-10-80-0.01-0.2-5-100-0.7.txt crosses], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-foundingYear-train-10-80-0.01-0.2-5-100-0.7.txt foundingYear], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-languageFamily-train-10-80-0.01-0.2-5-100-0.7.txt languageFamily], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-locationCity-train-10-80-0.01-0.2-5-100-0.7.txt locationCity], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-nationality-train-10-80-0.01-0.2-5-100-0.7.txt nationality], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-occupation-train-10-80-0.01-0.2-5-100-0.7.txt occupation], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-parent-train-10-80-0.01-0.2-5-100-0.7.txt parent], [http://basil-ell.de/ISWC2017/files/fusilli_results/fusilli-yearOfConstruction-train-10-80-0.01-0.2-5-100-0.7.txt yearOfConstruction].
 
 ** training data
 (set of sentences for each property)
