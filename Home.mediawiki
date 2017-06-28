@@ -42,6 +42,8 @@ For each property, for how many clusters did we find patterns:
  dbo:occupation -> 51 / 242 (21.07)
 
 == Pattern Files ==
+Each file is related to one cluster. Each file may contain multiple patterns.
+
 author: 
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-10-80-0.01-0.2-5-0.7-200-100-213-0.9.frequent_RDF 1]
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-10-80-0.01-0.2-5-0.7-200-100-248-1.frequent_RDF 2]
