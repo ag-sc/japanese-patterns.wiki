@@ -270,7 +270,10 @@ parent: [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-parent-tr
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-parent-train-3-10-80-0.01-0.2-5-0.7-200-100-545-0.9-dot.pdf 8]
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-parent-train-3-10-80-0.01-0.2-5-0.7-200-100-545-1-dot.pdf 9]
 yearOfConstruction: [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-yearOfConstruction-train-3-10-80-0.01-0.2-5-0.7-200-100-11-0.7-dot.pdf 1]
+
 === JPG, circo layout (coming soon) ===
+Warning: some images can be up to 30 MB in size.
+
 author: 
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-213-0.9-circo.pdf 1]
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-248-1-circo.pdf 2]
@@ -345,7 +348,10 @@ parent: [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-parent-tr
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-parent-train-3-10-80-0.01-0.2-5-0.7-200-100-545-0.9-circo.pdf.jpg 8]
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-parent-train-3-10-80-0.01-0.2-5-0.7-200-100-545-1-circo.pdf.jpg 9]
 yearOfConstruction: [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-yearOfConstruction-train-3-10-80-0.01-0.2-5-0.7-200-100-11-0.7-circo.pdf.jpg 1]
+
 === JPG, dot layout (coming soon) ===
+Warning: some images can be up to 7 MB in size.
+
 author: 
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-213-0.9-dot.pdf.jpg 1]
 [http://basil-ell.de/ISWC2017/files/patterns_and_pdfs/patterns-author-train-3-10-80-0.01-0.2-5-0.7-200-100-248-1-dot.pdf.jpg 2]
