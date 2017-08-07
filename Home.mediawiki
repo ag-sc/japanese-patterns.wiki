@@ -40,6 +40,17 @@ For each property, for how many clusters did we find patterns:
  occupation -> 63 / 242 (26.03)
  parent -> 40 / 316 (12.65)
  yearOfConstruction -> 1 / 10 (10)
+For each property, the number of patterns that we found:
+ author: 94
+ bandMember: 65
+ crosses: 1
+ foundingYear: 262
+ languageFamily: 35
+ locationCity: 38
+ nationality: 20
+ occupation: 225
+ parent: 118
+ yearOfConstruction: 1
 
 == Pattern Files ==
 Each file is related to one cluster. Each file may contain multiple patterns.
